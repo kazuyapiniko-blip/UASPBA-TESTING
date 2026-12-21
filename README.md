@@ -24,3 +24,5 @@ Catatan: klub saat ini berupa daftar keanggotaan; ruangan fisik dan misi klub me
 
 ## Tahap 5
 Latihan, level, dan misi klub ada di `src/systems/clubs.ts`. Empat lokasi latihan ada di sudut kota (lihat peta); tekan E di sana.
+
+deploy ulang
